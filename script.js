@@ -56,13 +56,13 @@
       nav_cv: "CV",
       hero_status: "Available for internship",
       hero_desc:
-        'Backed by a comprehensive background in <strong class="font-medium text-slate-900 dark:text-white">Computer Science, AI, and Signal & Image Processing</strong>, I bring a holistic perspective to processing, analyzing, and extracting value from complex data for demanding technical projects. <strong class="font-medium text-slate-900 dark:text-white">Seeking a 4 to 5-month internship starting April 2027.</strong>',
+        'Backed by a comprehensive background in <strong class="font-medium text-slate-900 dark:text-white">Computer Science, AI, and Signal & Image Processing</strong>, I bring a holistic perspective to processing, analyzing, and extracting value from complex data for demanding technical projects. <strong class="font-medium text-slate-900 dark:text-white">Seeking a 4- to 5-month internship starting April 2027.</strong>',
       hero_cta: "Explore projects",
       about_title: "About me",
       about_p1:
         'My background is built on a complementary academic path, a <strong class="font-medium text-slate-900 dark:text-white">Bachelor\'s degree in Computer Science</strong> for software engineering and systems foundations, a <strong class="font-medium text-slate-900 dark:text-white">Master\'s (M1) in Artificial Intelligence</strong> focused on modeling and machine learning, and <strong class="font-medium text-slate-900 dark:text-white">currently a Master\'s (M1) in Signal and Image Processing</strong> for complex, multidimensional data analysis.<br><br>This triple skill set allows me to operate across the entire technical pipeline, from software architecture and data engineering (Python, SQL, Data Warehouse) to modeling (Machine/Deep Learning, digital filtering). <strong class="font-medium text-slate-900 dark:text-white">My academic projects and immersion within the IT department of a major industrial group broadened my horizons and gave me a clear understanding of real world industry challenges.</strong>',
       about_p2:
-        'I am currently <strong class="font-medium text-slate-900 dark:text-white">seeking a 4 to 5-month internship starting April 2027</strong> (as well as a <strong class="font-medium text-slate-900 dark:text-white">Master 2 work-study program</strong>) within a team working on <strong class="font-medium text-slate-900 dark:text-white">data, AI, image processing and computer vision, or software engineering</strong> challenges.',
+        'I am currently <strong class="font-medium text-slate-900 dark:text-white">seeking a 4- to 5-month internship starting April 2027</strong> within a team working on <strong class="font-medium text-slate-900 dark:text-white">data, AI, image processing and computer vision, or software engineering</strong> challenges.',
       skills_kicker: "Skills",
       skills_title: "Tech Stack",
       skills_desc:
